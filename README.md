@@ -16,11 +16,17 @@ MenuFlow is a web-based application designed to help snack bars and small food b
 
 ## 🛠️ Technologies
 
+### Frontend
 - HTML5
 - CSS3
 - JavaScript
 
-*More technologies will be added as the project evolves.*
+### Backend
+- Java 21
+- Spring Boot
+- Spring Data JPA
+- PostgreSQL
+- Maven
 
 ## 📸 Screenshots
 

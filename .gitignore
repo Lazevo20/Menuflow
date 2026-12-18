@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar
@@ -36,3 +37,6 @@ build/
 !.env.example
 
 backend/target/
+=======
+
+>>>>>>> cb0a39e9c10890d2068bad99826d67907f72fec2
